@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous"/>
+    <script src="image/https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="image/https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="image/https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/e1150a3e13.js" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </head>
+  <style>
+
+.secretdrop-logo {
+  width: 80px;
+  height: 60px;
+}
+#navItem1 {
+  color: rgb(0, 54, 84);
+   font-family:'poppins',"sans-serif";
+}
+#navItem2 {
+  color: rgb(0, 54, 84);
+  font-family:'poppins',"sans-serif";
+}
+#navItem3 {
+  color: rgb(0, 54, 84);
+  font-family:'poppins',"sans-serif";
+}
+#navItem4 {
+  color:rgb(0, 54, 84);
+   font-family:'poppins',"sans-serif";
+}
+.banner-section-bg-container {
+  background-image: url("image/banner img.jpeg");
+  height: 100vh;
+  background-size: cover;
+}
+.banner-heading {
+  color:black;
+   font-family:'poppins',"sans-serif";
+  font-size: 45px;
+  font-weight: 300;
+}
+.banner-caption {
+  color:black;
+  font-family:'poppins',"sans-serif";
+  font-size: 24px;
+  font-weight: 300;
+}
+.custom-button {
+  color:black;
+  background-image: linear-gradient(white,pink);
+  width: 130px;
+  height: 45px;
+  border-width: 0;
+  border-radius: 8px;
+  margin-right: 10px;
+}
+.custom-outline-button {
+  color:white;
+  background-color: transparent;
+  width: 130px;
+  height: 45px;
+  border-style: solid;
+  border-width: 1px;
+  border-color:black;
+  border-radius: 8px;
+}
+.secret-section {
+  background-color: #f9fbfe;
+}
+.secret-section-heading {
+  color: #183b56;
+  font-family:'poppins',"sans-serif";
+  font-size: 28px;
+  font-weight: 700;
+}
+.secret-section-description {
+  color: #5a7184;
+ font-family:'poppins',"sans-serif";
+  font-size: 16px;
+}
+.secret-card {
+  text-align: center;
+  background-color: white;
+  border-style: solid;
+  border-width: 1px;
+  border-color: #e5eaf4;
+  border-radius: 16px;
+  box-shadow: #323f4b;
+}
+.secret-card-image {
+  width: 100px;
+  height: 90px;
+}
+.secret-card-title {
+  color: #323f4b;
+  font-family:'poppins',"sans-serif";
+  font-size: 22px;
+  font-weight: 500;
+}
+.secret-card-description {
+  color: #7b8794;
+  font-family:'poppins',"sans-serif";
+  font-size: 16px;
+}
+.offers {
+  color: #323f4b;
+  font-style: italic;
+  font-weight: 600;
+}
+.explore-menu-section {
+  background-color: white;
+}
+.menu-section-heading {
+  color: #183b56;
+   font-family:'poppins',"sans-serif";
+  font-size: 28px;
+  font-weight: 700;
+}
+.menu-item-image {
+  border-radius: 16px;
+}
+.menu-card-title {
+  color: #323f4b;
+  font-family:'poppins',"sans-serif";
+  font-size: 18px;
+  font-weight: 500;
+  margin-top: 24px;
+}
+.menu-item-link {
+  color: pink;
+  font-family:'poppins',"sans-serif";
+  font-size: 14px;
+  font-weight: 500;
+}
+.menu-item-card {
+  border-radius: 16px;
+}
+.Mystery-box-section {
+  background-color: #ffffff;
+}
+.Mystery-box-section-img {
+  width: 270px;
+}
+.Mystery-box-section-heading {
+  color: #183b56;
+  font-family:'poppins',"sans-serif";
+  font-size: 28px;
+  font-weight: 700;
+}
+.Mystery-box-section-description {
+  color: #5a7184;
+  font-family:'poppins',"sans-serif";
+  font-size: 16px;
+}
+.delivery-and-payment-section {
+  background-color: white;
+}
+.delivery-and-payment-section-img {
+  width: 270px;
+}
+.delivery-and-payment-section-heading {
+  color: #183b56;
+   font-family:'poppins',"sans-serif";
+  font-size: 28px;
+  font-weight: 700;
+}
+.delivery-and-payment-section-description {
+  color: #5a7184;
+   font-family:'poppins',"sans-serif";
+  font-size: 16px;
+}
+.payment-card-img {
+  width: 50px;
+  height: 50px;
+  margin-right: 28px;
+}
+.thanking-customers-section {
+  background-color:rgb(245, 246, 248);
+}
+.thanking-customers-section-heading {
+  color: #183b56;
+  font-family:'poppins',"sans-serif";
+  font-size: 28px;
+  font-weight: 700;
+}
+.thanking-customers-section-description {
+  color: #5a7184;
+  font-family:'poppins',"sans-serif";
+  font-size: 16px;
+}
+.thanking-customers-section-img {
+  width: 270px;
+  margin-bottom: 20px;
+}
+.thanking-customers-section-modal-title {
+  color: pink;
+  font-weight: 800;
+}
+.follow-us-section {
+  background-color: white;
+}
+.follow-us-section-heading {
+  text-align: center;
+  color: #183b56;
+  font-family:'poppins',"sans-serif";
+  font-size: 28px;
+  font-weight: 700;
+}
+.follow-us-icon-container {
+  background-color: rgb(254, 169, 183);
+  width: 80px;
+  height: 80px;
+  border-radius: 40px;
+  margin: 15px;
+  padding-top: 22px;
+  padding-bottom: 14px;
+  padding-right: 16px;
+  padding-left: 22px;
+}
+.icon {
+  color: rgb(0, 0, 0);
+  font-size: 35px;
+}
+.address11-section {
+  background-color: #0d2436;
+}
+.address11-section-mail-id {
+  color: #959ead;
+   font-family:'poppins',"sans-serif";
+  font-weight: bold;
+  font-size: 16px;
+  margin-top: 20px;
+}
+.address11-section-address {
+  color: #959ead;
+   font-family:'poppins',"sans-serif";
+  font-size: 14px;
+}
+.secretdrop11-logo {
+  width: 100px;
+  height: 90px;
+}
+  </style>
+  <body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <img
+            src="image/website-logo.jpeg"
+            class="secretdrop-logo"
+          />
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav ml-auto">
+            <a class="nav-link active" id="navItem1" href=""secretSection">
+              Home
+              <span class="sr-only">(current)</span>
+            </a>
+            <a class="nav-link" href="#dealsSection" id="navItem2">deals</a>
+            <a class="nav-link" href="#categoriesSection" id="navItem3">categories</a>
+            <a class="nav-link" href="#cartSection" id="navItem3">cart</a>
+            <a class="nav-link" href="#wishlistSection" id="navItem3">wishlist</a>
+            <a class="nav-link" href="#loginSection" id="navItem4">login/signup</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="banner-section-bg-container d-flex justify-content-center flex-column">
+      <div class="text-center">
+        <h1 class="banner-heading mb-3">Get Your Secret Drop Now</h1>
+        <p class="banner-caption mb-4">Every Box Holds A Suprise</p>
+        <a href="https://www.bing.com/ck/a?!&&p=e9e1ae5b30b9ae95783b2c708124d12561b3f82d770f04a33de68b78072f4a59JmltdHM9MTc4Mjg2NDAwMA&ptn=3&ver=2&hsh=4&fclid=1d343126-b753-6ea1-1165-229ab6e16f00&psq=lucky+spin+game&u=a1aHR0cHM6Ly93d3cuc3Bpbmx1Y2t5LmNvbS8&ntb=1" target="_blank">
+          <button class="custom-button">Lucky Spin</button>
+          </a>
+          <button class="custom-button"
+          onclick="document.getElementById('exploreMenuSection').scrollIntoView({behavior:'smooth'})">
+             Order Now
+              </button>
+      </div>
+    </div>
+    <div class="secret-section pt-5 pb-5" id="secretSection">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <h1 class="secret-section-heading">Why Choose Us?</h1>
+            <p class="secret-section-description">
+             🎉 Exciting Surprises
+                 Every box contains carefully selected items to make unboxing fun and memorable.
+            </p>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="shadow secret-card p-3 mb-3">
+              <img
+                src="image/fast delivery.jpeg"
+                class="secret-card-image"
+              />
+              <h1 class="secret-card-title mt-3">Fast Delivery</h1>
+              <p class="secret-card-description">
+                We ensure your orders are packed with care and delivered to your doorstep quickly and safely
+              </p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="shadow secret-card p-3 mb-3">
+              <img
+                src="image/premium quality.jpeg"
+                class="secret-card-image"
+              />
+              <h1 class="secret-card-title mt-3">Premium Quality</h1>
+              <p class="secret-card-description">
+               We carefully slect high-quality products to ensure every mystery box is worth the excitement
+              </p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="shadow secret-card p-3 mb-3">
+              <img
+                src="image/best offers card.jpeg"
+                class="secret-card-image"
+              />
+              <h1 class="secret-card-title mt-3">Best Offers</h1>
+              <p class="secret-card-description">
+               Enjoy exclusive deals,special discount upto
+                <span class="offers">50% OFF</span>
+               and exciting coupans on our mystery boxes
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="explore-menu-section pt-5 pb-5" id="exploreMenuSection">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <h1 class="menu-section-heading">Explore Our Mystery Boxes</h1>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="shadow menu-item-card p-3 mb-3">
+              <img
+                src="image/art.image.jpeg"
+                class="menu-item-image w-100"
+              />
+              <h1 class="menu-card-title">Art Supplies Mystery Box</h1>
+              <a href="" class="menu-item-link">
+                Explore All
+                <svg width="16px" height="16px" viewBox="0 0 16 16" class="bi bi-arrow-right-short" fill="#d0b200" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    fill-rule="evenodd"
+                    d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="shadow menu-item-card p-3 mb-3">
+              <img
+                src="image/anime.image.jpeg"
+                class="menu-item-image w-100"
+              />
+              <h1 class="menu-card-title">Anime Mystery Box</h1>
+              <a href="" class="menu-item-link">
+                Explore All
+                <svg width="16px" height="16px" viewBox="0 0 16 16" class="bi bi-arrow-right" fill="#d0b200" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    fill-rule="evenodd"
+                    d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="menu-item-card shadow p-3 mb-3">
+              <img
+                src="image/games.image.jpeg"
+                class="menu-item-image w-100"
+              />
+              <h1 class="menu-card-title">Gaming Mystery Box</h1>
+              <a href="" class="menu-item-link">
+                Explore All
+                <svg width="16px" height="16px" viewBox="0 0 16 16" class="bi bi-arrow-right" fill="#d0b200" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    fill-rule="evenodd"
+                    d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="menu-item-card shadow p-3 mb-3">
+              <img
+                src="image/snacks.image.jpeg"
+                class="menu-item-image w-100"
+              />
+              <h1 class="menu-card-title">snacks Mystery Box</h1>
+              <a href="" class="menu-item-link">
+                Explore all
+                <svg width="16px" height="16px" viewBox="0 0 16 16" class="bi bi-arrow-right" fill="#d0b200" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    fill-rule="evenodd"
+                    d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="menu-item-card shadow p-3 mb-3">
+              <img
+                src="image/eco products.image.jpeg"
+                class="menu-item-image w-100"
+              />
+              <h1 class="menu-card-title">Eco Friendly Mystery Box</h1>
+              <a href="" class="menu-item-link">
+                Explore All
+                <svg width="16px" height="16px" viewBox="0 0 16 16" class="bi bi-arrow-right" fill="#d0b200" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    fill-rule="evenodd"
+                    d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="menu-item-card shadow p-3 mb-3">
+              <img
+                src="image/soft toys.image.jpeg"
+                class="menu-item-image w-100"
+              />
+              <h1 class="menu-card-title">Soft Toy Mystery Box</h1>
+              <a href="" class="menu-item-link">
+                 Explore All
+                <svg width="16px" height="16px" viewBox="0 0 16 16" class="bi bi-arrow-right" fill="#d0b200" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    fill-rule="evenodd"
+                    d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="menu-item-card shadow p-3 mb-3">
+              <img
+                src="image/comics.image.jpeg"
+                class="menu-item-image w-100"
+              />
+              <h1 class="menu-card-title">Comic Book Mystery Box</h1>
+              <a href="" class="menu-item-link">
+                Explore All
+                <svg width="16px" height="16px" viewBox="0 0 16 16" class="bi bi-arrow-right" fill="#d0b200" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    fill-rule="evenodd"
+                    d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="menu-item-card shadow p-3 mb-3">
+              <img
+                src="image/pet care.image.jpeg"
+                class="menu-item-image w-100"
+              />
+              <h1 class="menu-card-title">Pet Care Mystery Box</h1>
+              <a href="" class="menu-item-link">
+                Explore All
+                <svg width="16px" height="16px" viewBox="0 0 16 16" class="bi bi-arrow-right" fill="#d0b200" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    fill-rule="evenodd"
+                    d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="Mystery-box-section pt-5 pb-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-md-5">
+            <div class="text-center">
+              <img
+                src="image/pinkcat.jpeg"
+                class="Mystery-box-section-img"
+              />
+            </div>
+          </div>
+          <div class="col-12 col-md-7">
+            <h1 class="Mystery-box-section-heading">
+             About Secret Drop
+            </h1>
+            <p class="Mystery-box-section-description">
+             Secret Drop is a fun and exciting mystery box destination where every purchase brings a new surprise. From Gaming and Tech to Anime, Books, Art Supplies, Snacks, Kawaii Collectibles, and best goodies, our carefully curated mystery boxes are designed to make every unboxing a memorable experience.
+            </p>
+            <a href="https://youtu.be/wYNHXvG5jn4?si=zgG5PKgAcW68agqC" target="_blank">
+              <button class="custom-button">Watch Video</button>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="delivery-and-payment-section pt-5 pb-5" id="deliveryPaymentSection">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-md-5 order-1 order-md-2">
+            <div class="text-center">
+              <img
+                src="image/delivery11.jpeg"
+                class="delivery-and-payment-section-img"
+              />
+            </div>
+          </div>
+          <div class="col-12 col-md-7 order-2 order-md-1">
+            <h1 class="delivery-and-payment-section-heading">
+              Delivery and Payment
+            </h1>
+            <p class="delivery-and-payment-section-description">
+              Enjoy hassle-free payment with the plenitude of payment options
+              available for you. Get live tracking and locate your box on a
+              live map. It's quite a sight to see your box arrive to your door.
+              Plus, you get a 5% discount on every order every time you pay
+              online.
+            </p>
+            <button class="custom-button">Order Now</button>
+            <div class="mt-3">
+              <img
+                src="image/americanexpress.jpeg"
+                class="payment-card-img"
+              />
+              <img
+                src="image/paypal.jpeg"
+                class="payment-card-img"
+              />
+              <img
+                src="image/visa.jpeg"
+                class="payment-card-img"
+              />
+              <img
+                src="image/discover.jpeg"
+                class="payment-card-img"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="thanking-customers-section pt-5 pb-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-md-7 d-flex flex-column justify-content-center">
+            <h1 class="thanking-customers-section-heading">
+              Thank you for being a valuable customer to us.
+            </h1>
+            <p class="thanking-customers-section-description">
+              We have a surprise gift for you
+            </p>
+            <div class="d-md-none">
+              <img
+                src="image/gift4you.jpeg"
+                class="thanking-customers-section-img"
+              />
+            </div>
+            <div>
+              <a href="https://youtube.com/shorts/7P5hUTlIkoM?si=RKwFkDMB9aFWht0a" target="_blank">
+                <button class="custom-button">Watch Video</button>
+              </a>
+              <button type="button" class="custom-button" data-toggle="modal" data-target="#exampleModal">
+                Redeem Gift
+              </button>
+              <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog mt-5">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <h5 class="modal-title thanking-customers-section-modal-title" id="exampleModalLabel">
+                        Gift Voucher
+                      </h5>
+                      <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                      </button>
+                    </div>
+                    <div class="modal-body">
+                      <img
+                        src="image/gift4you.jpeg"
+                        class="w-100"
+                      />
+                    </div>
+                    <div class="modal-footer">
+                      <button type="button" class="btn btn-secondary" data-dismiss="modal">
+                        Close
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-5 d-none d-md-block">
+            <img
+              src="image/gift4you.jpeg"
+              class="thanking-customers-section-img"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="follow-us-section pt-5 pb-5" id="followUsSection">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <h1 class="follow-us-section-heading">Follow Us</h1>
+          </div>
+          <div class="col-12">
+            <div class="d-flex flex-row justify-content-center">
+              <div class="follow-us-icon-container">
+                <i class="fab fa-twitter icon"></i>
+              </div>
+              <div class="follow-us-icon-container">
+                <i class="fab fa-instagram icon"></i>
+              </div>
+              <div class="follow-us-icon-container">
+                <i class="fab fa-facebook icon"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="address11-section pt-5 pb-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 text-center">
+            <img
+             src="image/website11-logo.jpeg"
+              class="secretdrop11-logo"
+            />
+            <h1 class="address11-section-mail-id">orders@secretdrop.com</h1>
+            <p class="address11-section-address">
+              806-C Ayur Trissur, Kerala, India
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
